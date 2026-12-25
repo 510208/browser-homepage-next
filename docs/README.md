@@ -1,3 +1,5 @@
+<img src="/docs/assets/screenshot.png" alt="Logo" align="right" />
+
 <center><img src="/docs/assets/wordmarks.svg" alt="Logo" width="300" align="right" /></center>
 
 # Browser Homepage Next
